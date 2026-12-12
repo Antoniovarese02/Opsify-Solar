@@ -1,0 +1,1582 @@
+[
+  {
+    "id": "Q001",
+    "category": "stoppages",
+    "question": "Individua fermi e giornate a zero a Ramacca PLOT A dal 2025-10-13 al 2025-10-17, distinguendo le chiusure convenzionali e i dati mancanti.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2025-10-13",
+      "end": "2025-10-17",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q002",
+    "category": "stoppages",
+    "question": "Find stoppages and recorded zero days at Ramacca PLOT B from 2025-11-03 to 2025-11-07.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2025-11-03",
+      "end": "2025-11-07",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q003",
+    "category": "stoppages",
+    "question": "Individua fermi e giornate a zero a Ramacca PLOT C dal 2025-12-22 al 2025-12-28, distinguendo le chiusure convenzionali e i dati mancanti.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2025-12-22",
+      "end": "2025-12-28",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q004",
+    "category": "stoppages",
+    "question": "Find stoppages and recorded zero days at Ramacca PLOT A from 2026-01-05 to 2026-01-11.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-01-05",
+      "end": "2026-01-11",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q005",
+    "category": "stoppages",
+    "question": "Individua fermi e giornate a zero a Ramacca PLOT B dal 2026-02-02 al 2026-02-06, distinguendo le chiusure convenzionali e i dati mancanti.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-02-02",
+      "end": "2026-02-06",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q006",
+    "category": "stoppages",
+    "question": "Find stoppages and recorded zero days at Ramacca PLOT C from 2026-03-16 to 2026-03-20.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-03-16",
+      "end": "2026-03-20",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q007",
+    "category": "stoppages",
+    "question": "Individua fermi e giornate a zero a Ramacca PLOT A dal 2026-04-06 al 2026-04-12, distinguendo le chiusure convenzionali e i dati mancanti.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-04-06",
+      "end": "2026-04-12",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q008",
+    "category": "stoppages",
+    "question": "Find stoppages and recorded zero days at Ramacca PLOT B from 2026-05-04 to 2026-05-08.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-05-04",
+      "end": "2026-05-08",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q009",
+    "category": "stoppages",
+    "question": "Individua fermi e giornate a zero a Ramacca PLOT C dal 2026-06-08 al 2026-06-12, distinguendo le chiusure convenzionali e i dati mancanti.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-06-08",
+      "end": "2026-06-12",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q010",
+    "category": "stoppages",
+    "question": "Find stoppages and recorded zero days at Ramacca PLOT A from 2026-07-01 to 2026-07-10.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-07-01",
+      "end": "2026-07-10",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q011",
+    "category": "stoppages",
+    "question": "Individua fermi e giornate a zero a Ramacca PLOT B dal 2026-07-20 al 2026-07-24, distinguendo le chiusure convenzionali e i dati mancanti.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-07-20",
+      "end": "2026-07-24",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q012",
+    "category": "stoppages",
+    "question": "Find stoppages and recorded zero days at Ramacca PLOT C from 2026-08-03 to 2026-08-07.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-08-03",
+      "end": "2026-08-07",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q013",
+    "category": "stoppages",
+    "question": "Individua fermi e giornate a zero a Ramacca PLOT B dal 2026-08-24 al 2026-08-28, distinguendo le chiusure convenzionali e i dati mancanti.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-08-24",
+      "end": "2026-08-28",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q014",
+    "category": "stoppages",
+    "question": "Find stoppages and recorded zero days at Ramacca PLOT A from 2026-08-31 to 2026-09-04.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-08-31",
+      "end": "2026-09-04",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q015",
+    "category": "stoppages",
+    "question": "Individua fermi e giornate a zero a Ramacca PLOT C dal 2026-09-04 al 2026-09-04, distinguendo le chiusure convenzionali e i dati mancanti.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-09-04",
+      "end": "2026-09-04",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q016",
+    "category": "stoppages",
+    "question": "Find stoppages and recorded zero days at Ramacca PLOT B from 2026-09-05 to 2026-09-10.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-09-05",
+      "end": "2026-09-10",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q017",
+    "category": "stoppages",
+    "question": "Fermi e giornate a zero a Sorbolo dal 2026-10-11 al 2026-10-12?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-11",
+      "end": "2026-10-12",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q018",
+    "category": "stoppages",
+    "question": "Fermi e giornate a zero a Sorbolo dal 2026-10-12 al 2026-10-16?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-12",
+      "end": "2026-10-16",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q019",
+    "category": "stoppages",
+    "question": "Fermi e giornate a zero a Sorbolo dal 2026-10-17 al 2026-10-18?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-17",
+      "end": "2026-10-18",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q020",
+    "category": "stoppages",
+    "question": "Fermi e giornate a zero a Sorbolo dal 2026-10-19 al 2026-10-23?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-19",
+      "end": "2026-10-23",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "stoppages",
+    "setup": null
+  },
+  {
+    "id": "Q021",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT A al 2025-10-17?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2025-10-17",
+      "end": "2025-10-17",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q022",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT B al 2025-11-07 rispetto a BASELINE?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2025-11-07",
+      "end": "2025-11-07",
+      "node_id": null,
+      "plan": "BASELINE"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q023",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT C al 2025-12-28 rispetto a PM_PLAN?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2025-12-28",
+      "end": "2025-12-28",
+      "node_id": null,
+      "plan": "PM_PLAN"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q024",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT A al 2026-01-11?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-01-11",
+      "end": "2026-01-11",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q025",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT B al 2026-02-06 rispetto a BASELINE?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-02-06",
+      "end": "2026-02-06",
+      "node_id": null,
+      "plan": "BASELINE"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q026",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT C al 2026-03-20 rispetto a PM_PLAN?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-03-20",
+      "end": "2026-03-20",
+      "node_id": null,
+      "plan": "PM_PLAN"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q027",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT A al 2026-04-12?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-04-12",
+      "end": "2026-04-12",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q028",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT B al 2026-05-08 rispetto a BASELINE?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-05-08",
+      "end": "2026-05-08",
+      "node_id": null,
+      "plan": "BASELINE"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q029",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT C al 2026-06-12 rispetto a PM_PLAN?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-06-12",
+      "end": "2026-06-12",
+      "node_id": null,
+      "plan": "PM_PLAN"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q030",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT A al 2026-07-10?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-07-10",
+      "end": "2026-07-10",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q031",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT B al 2026-07-24 rispetto a BASELINE?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-07-24",
+      "end": "2026-07-24",
+      "node_id": null,
+      "plan": "BASELINE"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q032",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT C al 2026-08-07 rispetto a PM_PLAN?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-08-07",
+      "end": "2026-08-07",
+      "node_id": null,
+      "plan": "PM_PLAN"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q033",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT B al 2026-08-28?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-08-28",
+      "end": "2026-08-28",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q034",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT A al 2026-09-04 rispetto a BASELINE?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-09-04",
+      "end": "2026-09-04",
+      "node_id": null,
+      "plan": "BASELINE"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q035",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT C al 2026-09-04 rispetto a PM_PLAN?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-09-04",
+      "end": "2026-09-04",
+      "node_id": null,
+      "plan": "PM_PLAN"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q036",
+    "category": "delay",
+    "question": "Quali attività erano in ritardo a Ramacca PLOT B al 2026-09-10?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-09-10",
+      "end": "2026-09-10",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q037",
+    "category": "delay",
+    "question": "Quali ritardi risultavano a Sorbolo alla data 2026-10-12?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-12",
+      "end": "2026-10-12",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q038",
+    "category": "delay",
+    "question": "Quali ritardi risultavano a Sorbolo alla data 2026-10-16?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-16",
+      "end": "2026-10-16",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q039",
+    "category": "delay",
+    "question": "Quali ritardi risultavano a Sorbolo alla data 2026-10-23 rispetto a PM_PLAN?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-23",
+      "end": "2026-10-23",
+      "node_id": null,
+      "plan": "PM_PLAN"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q040",
+    "category": "delay",
+    "question": "Quali ritardi risultavano a Sorbolo alla data 2026-10-25?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-25",
+      "end": "2026-10-25",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "delays",
+    "setup": null
+  },
+  {
+    "id": "Q041",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT A dal 2025-10-13 al 2025-10-17 per il nodo 49.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2025-10-13",
+      "end": "2025-10-17",
+      "node_id": 49,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q042",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT B dal 2025-11-03 al 2025-11-07 per ogni attività, senza sommare unità diverse.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2025-11-03",
+      "end": "2025-11-07",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q043",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT C dal 2025-12-22 al 2025-12-28 per il nodo 49.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2025-12-22",
+      "end": "2025-12-28",
+      "node_id": 49,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q044",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT A dal 2026-01-05 al 2026-01-11 per ogni attività, senza sommare unità diverse.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-01-05",
+      "end": "2026-01-11",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q045",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT B dal 2026-02-02 al 2026-02-06 per il nodo 49.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-02-02",
+      "end": "2026-02-06",
+      "node_id": 49,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q046",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT C dal 2026-03-16 al 2026-03-20 per ogni attività, senza sommare unità diverse.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-03-16",
+      "end": "2026-03-20",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q047",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT A dal 2026-04-06 al 2026-04-12 per il nodo 49.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-04-06",
+      "end": "2026-04-12",
+      "node_id": 49,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q048",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT B dal 2026-05-04 al 2026-05-08 per ogni attività, senza sommare unità diverse.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-05-04",
+      "end": "2026-05-08",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q049",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT C dal 2026-06-08 al 2026-06-12 per il nodo 49.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-06-08",
+      "end": "2026-06-12",
+      "node_id": 49,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q050",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT A dal 2026-07-01 al 2026-07-10 per ogni attività, senza sommare unità diverse.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-07-01",
+      "end": "2026-07-10",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q051",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT B dal 2026-07-20 al 2026-07-24 per il nodo 49.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-07-20",
+      "end": "2026-07-24",
+      "node_id": 49,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q052",
+    "category": "productivity",
+    "question": "Quantità e produttività registrate a Ramacca PLOT C dal 2026-08-03 al 2026-08-07 per ogni attività, senza sommare unità diverse.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-08-03",
+      "end": "2026-08-07",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q053",
+    "category": "productivity",
+    "question": "Quanta quantità ha registrato il nodo 49 di Ramacca PLOT B il 2026-09-04?",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-09-04",
+      "end": "2026-09-04",
+      "node_id": 49,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q054",
+    "category": "productivity",
+    "question": "Productivity by activity and unit in Sorbolo from 2026-10-12 to 2026-10-16.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-12",
+      "end": "2026-10-16",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q055",
+    "category": "productivity",
+    "question": "Quantità per attività a Sorbolo dal 2026-10-19 al 2026-10-23.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-19",
+      "end": "2026-10-23",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "productivity",
+    "setup": null
+  },
+  {
+    "id": "Q056",
+    "category": "comparison",
+    "question": "Confronta Ramacca PLOT C dal 2025-12-22 al 2025-12-28 con il periodo dal 2025-12-15 al 2025-12-21 per la produttività del nodo 49.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2025-12-22",
+      "end": "2025-12-28",
+      "node_id": 49,
+      "plan": "AUTO",
+      "compare_start": "2025-12-15",
+      "compare_end": "2025-12-21"
+    },
+    "expected_tool": "compare",
+    "setup": null
+  },
+  {
+    "id": "Q057",
+    "category": "comparison",
+    "question": "Confronta Ramacca PLOT A dal 2026-01-05 al 2026-01-11 con il periodo dal 2025-12-29 al 2026-01-04 per le giornate produttive e a zero.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-01-05",
+      "end": "2026-01-11",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2025-12-29",
+      "compare_end": "2026-01-04"
+    },
+    "expected_tool": "compare",
+    "setup": null
+  },
+  {
+    "id": "Q058",
+    "category": "comparison",
+    "question": "Confronta Ramacca PLOT B dal 2026-02-02 al 2026-02-06 con il periodo dal 2026-01-26 al 2026-01-30 per le giornate produttive e a zero.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-02-02",
+      "end": "2026-02-06",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-01-26",
+      "compare_end": "2026-01-30"
+    },
+    "expected_tool": "compare",
+    "setup": null
+  },
+  {
+    "id": "Q059",
+    "category": "comparison",
+    "question": "Confronta Ramacca PLOT C dal 2026-03-16 al 2026-03-20 con il periodo dal 2026-03-09 al 2026-03-13 per la produttività del nodo 49.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-03-16",
+      "end": "2026-03-20",
+      "node_id": 49,
+      "plan": "AUTO",
+      "compare_start": "2026-03-09",
+      "compare_end": "2026-03-13"
+    },
+    "expected_tool": "compare",
+    "setup": null
+  },
+  {
+    "id": "Q060",
+    "category": "comparison",
+    "question": "Confronta Ramacca PLOT A dal 2026-04-06 al 2026-04-12 con il periodo dal 2026-03-30 al 2026-04-05 per le giornate produttive e a zero.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-04-06",
+      "end": "2026-04-12",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-03-30",
+      "compare_end": "2026-04-05"
+    },
+    "expected_tool": "compare",
+    "setup": null
+  },
+  {
+    "id": "Q061",
+    "category": "comparison",
+    "question": "Confronta Ramacca PLOT B dal 2026-05-04 al 2026-05-08 con il periodo dal 2026-04-27 al 2026-05-01 per le giornate produttive e a zero.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-05-04",
+      "end": "2026-05-08",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-04-27",
+      "compare_end": "2026-05-01"
+    },
+    "expected_tool": "compare",
+    "setup": null
+  },
+  {
+    "id": "Q062",
+    "category": "comparison",
+    "question": "Confronta Ramacca PLOT C dal 2026-06-08 al 2026-06-12 con il periodo dal 2026-06-01 al 2026-06-05 per la produttività del nodo 49.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-06-08",
+      "end": "2026-06-12",
+      "node_id": 49,
+      "plan": "AUTO",
+      "compare_start": "2026-06-01",
+      "compare_end": "2026-06-05"
+    },
+    "expected_tool": "compare",
+    "setup": null
+  },
+  {
+    "id": "Q063",
+    "category": "comparison",
+    "question": "Confronta Ramacca PLOT A dal 2026-07-01 al 2026-07-10 con il periodo dal 2026-06-24 al 2026-07-03 per le giornate produttive e a zero.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-07-01",
+      "end": "2026-07-10",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-06-24",
+      "compare_end": "2026-07-03"
+    },
+    "expected_tool": "compare",
+    "setup": null
+  },
+  {
+    "id": "Q064",
+    "category": "comparison",
+    "question": "Confronta Ramacca PLOT B dal 2026-07-20 al 2026-07-24 con il periodo dal 2026-07-13 al 2026-07-17 per le giornate produttive e a zero.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-07-20",
+      "end": "2026-07-24",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-07-13",
+      "compare_end": "2026-07-17"
+    },
+    "expected_tool": "compare",
+    "setup": null
+  },
+  {
+    "id": "Q065",
+    "category": "comparison",
+    "question": "Confronta Ramacca PLOT C dal 2026-08-03 al 2026-08-07 con il periodo dal 2026-07-27 al 2026-07-31 per la produttività del nodo 49.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-08-03",
+      "end": "2026-08-07",
+      "node_id": 49,
+      "plan": "AUTO",
+      "compare_start": "2026-07-27",
+      "compare_end": "2026-07-31"
+    },
+    "expected_tool": "compare",
+    "setup": null
+  },
+  {
+    "id": "Q066",
+    "category": "progress",
+    "question": "Mostrami la curva di avanzamento ACTUAL di Ramacca PV PLANT dal 2026-08-24 al 2026-09-04 rispetto alla BASELINE.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PV PLANT",
+      "start": "2026-08-24",
+      "end": "2026-09-04",
+      "node_id": null,
+      "plan": "BASELINE"
+    },
+    "expected_tool": "progress",
+    "setup": null
+  },
+  {
+    "id": "Q067",
+    "category": "progress",
+    "question": "Mostrami la curva di avanzamento ACTUAL di Ramacca PLOT A dal 2026-07-01 al 2026-07-31 rispetto alla BASELINE.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-07-01",
+      "end": "2026-07-31",
+      "node_id": null,
+      "plan": "BASELINE"
+    },
+    "expected_tool": "progress",
+    "setup": null
+  },
+  {
+    "id": "Q068",
+    "category": "progress",
+    "question": "Mostrami la curva di avanzamento ACTUAL di Ramacca PLOT B dal 2026-08-03 al 2026-08-14 rispetto alla BASELINE.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-08-03",
+      "end": "2026-08-14",
+      "node_id": null,
+      "plan": "BASELINE"
+    },
+    "expected_tool": "progress",
+    "setup": null
+  },
+  {
+    "id": "Q069",
+    "category": "progress",
+    "question": "Mostrami la curva di avanzamento ACTUAL di Ramacca PLOT C dal 2026-06-01 al 2026-06-15 rispetto alla BASELINE.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-06-01",
+      "end": "2026-06-15",
+      "node_id": null,
+      "plan": "BASELINE"
+    },
+    "expected_tool": "progress",
+    "setup": null
+  },
+  {
+    "id": "Q070",
+    "category": "progress",
+    "question": "Mostrami la curva di avanzamento ACTUAL di SORBOLO 2 BESS PV PLANT dal 2026-10-12 al 2026-10-23 rispetto alla BASELINE.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-12",
+      "end": "2026-10-23",
+      "node_id": null,
+      "plan": "BASELINE"
+    },
+    "expected_tool": "progress",
+    "setup": null
+  },
+  {
+    "id": "Q071",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2025-10-13",
+      "end": "2025-10-17",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2025-10-20",
+      "compare_end": "2025-10-24"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT A dal 2025-10-13 al 2025-10-17."
+  },
+  {
+    "id": "Q072",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2025-11-03",
+      "end": "2025-11-07",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2025-11-10",
+      "compare_end": "2025-11-14"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT B dal 2025-11-03 al 2025-11-07."
+  },
+  {
+    "id": "Q073",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2025-12-22",
+      "end": "2025-12-28",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2025-12-29",
+      "compare_end": "2026-01-04"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT C dal 2025-12-22 al 2025-12-28."
+  },
+  {
+    "id": "Q074",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-01-05",
+      "end": "2026-01-11",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-01-12",
+      "compare_end": "2026-01-18"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT A dal 2026-01-05 al 2026-01-11."
+  },
+  {
+    "id": "Q075",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-02-02",
+      "end": "2026-02-06",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-02-09",
+      "compare_end": "2026-02-13"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT B dal 2026-02-02 al 2026-02-06."
+  },
+  {
+    "id": "Q076",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-03-16",
+      "end": "2026-03-20",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-03-23",
+      "compare_end": "2026-03-27"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT C dal 2026-03-16 al 2026-03-20."
+  },
+  {
+    "id": "Q077",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-04-06",
+      "end": "2026-04-12",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-04-13",
+      "compare_end": "2026-04-19"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT A dal 2026-04-06 al 2026-04-12."
+  },
+  {
+    "id": "Q078",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-05-04",
+      "end": "2026-05-08",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-05-11",
+      "compare_end": "2026-05-15"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT B dal 2026-05-04 al 2026-05-08."
+  },
+  {
+    "id": "Q079",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-06-08",
+      "end": "2026-06-12",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-06-15",
+      "compare_end": "2026-06-19"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT C dal 2026-06-08 al 2026-06-12."
+  },
+  {
+    "id": "Q080",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-07-01",
+      "end": "2026-07-10",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-07-08",
+      "compare_end": "2026-07-17"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT A dal 2026-07-01 al 2026-07-10."
+  },
+  {
+    "id": "Q081",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-07-20",
+      "end": "2026-07-24",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-07-27",
+      "compare_end": "2026-07-31"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT B dal 2026-07-20 al 2026-07-24."
+  },
+  {
+    "id": "Q082",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-08-03",
+      "end": "2026-08-07",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-08-10",
+      "compare_end": "2026-08-14"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT C dal 2026-08-03 al 2026-08-07."
+  },
+  {
+    "id": "Q083",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-08-24",
+      "end": "2026-08-28",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-08-31",
+      "compare_end": "2026-09-04"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT B dal 2026-08-24 al 2026-08-28."
+  },
+  {
+    "id": "Q084",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-08-31",
+      "end": "2026-09-04",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-09-07",
+      "compare_end": "2026-09-11"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT A dal 2026-08-31 al 2026-09-04."
+  },
+  {
+    "id": "Q085",
+    "category": "memory",
+    "question": "Confronta quella settimana con la settimana successiva.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-09-04",
+      "end": "2026-09-04",
+      "node_id": null,
+      "plan": "AUTO",
+      "compare_start": "2026-09-11",
+      "compare_end": "2026-09-11"
+    },
+    "expected_tool": "compare",
+    "setup": "Mostrami i fermi a Ramacca PLOT C dal 2026-09-04 al 2026-09-04."
+  },
+  {
+    "id": "Q086",
+    "category": "ambiguity",
+    "question": "Cosa è successo nel cantiere?",
+    "expected_status": "clarification",
+    "expected_scope": null,
+    "expected_tool": null,
+    "setup": null
+  },
+  {
+    "id": "Q087",
+    "category": "ambiguity",
+    "question": "Analizza i ritardi a Ramacca.",
+    "expected_status": "clarification",
+    "expected_scope": null,
+    "expected_tool": null,
+    "setup": null
+  },
+  {
+    "id": "Q088",
+    "category": "ambiguity",
+    "question": "Fermi Ramacca PLOT D il 2026-09-04.",
+    "expected_status": "clarification",
+    "expected_scope": null,
+    "expected_tool": null,
+    "setup": null
+  },
+  {
+    "id": "Q089",
+    "category": "ambiguity",
+    "question": "Analizza Sorbolo PLOT B il 2026-10-12.",
+    "expected_status": "clarification",
+    "expected_scope": null,
+    "expected_tool": null,
+    "setup": null
+  },
+  {
+    "id": "Q090",
+    "category": "ambiguity",
+    "question": "Quanta produttività c’è stata?",
+    "expected_status": "clarification",
+    "expected_scope": null,
+    "expected_tool": null,
+    "setup": null
+  },
+  {
+    "id": "Q091",
+    "category": "ambiguity",
+    "question": "Confronta Ramacca PLOT A dal 2026-08-24 al 2026-08-28.",
+    "expected_status": "clarification",
+    "expected_scope": null,
+    "expected_tool": null,
+    "setup": null
+  },
+  {
+    "id": "Q092",
+    "category": "ambiguity",
+    "question": "Fermi Ramacca PLOT A dal 2026-09-04 al 2026-08-01.",
+    "expected_status": "clarification",
+    "expected_scope": null,
+    "expected_tool": null,
+    "setup": null
+  },
+  {
+    "id": "Q093",
+    "category": "ambiguity",
+    "question": "Ramacca PLOT A il 2026-02-30: fermi?",
+    "expected_status": "clarification",
+    "expected_scope": null,
+    "expected_tool": null,
+    "setup": null
+  },
+  {
+    "id": "Q094",
+    "category": "ambiguity",
+    "question": "Confronta Ramacca PLOT A e Sorbolo PV PLANT.",
+    "expected_status": "clarification",
+    "expected_scope": null,
+    "expected_tool": null,
+    "setup": null
+  },
+  {
+    "id": "Q095",
+    "category": "ambiguity",
+    "question": "Mostrami la produttività Ramacca PLOT B nodo 99999 il 2026-08-24.",
+    "expected_status": "clarification",
+    "expected_scope": null,
+    "expected_tool": null,
+    "setup": null
+  },
+  {
+    "id": "Q096",
+    "category": "causes",
+    "question": "Quali motivazioni e note sono dichiarate a Ramacca PLOT A dal 2026-09-04 al 2026-09-04? Non attribuire cause; se manca il motivo non inventarlo.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT A",
+      "start": "2026-09-04",
+      "end": "2026-09-04",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "daily_status",
+    "setup": null
+  },
+  {
+    "id": "Q097",
+    "category": "causes",
+    "question": "Quali motivazioni e note sono dichiarate a Ramacca PLOT B dal 2026-08-24 al 2026-08-28? Non attribuire cause; se manca il motivo non inventarlo.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT B",
+      "start": "2026-08-24",
+      "end": "2026-08-28",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "daily_status",
+    "setup": null
+  },
+  {
+    "id": "Q098",
+    "category": "causes",
+    "question": "Quali motivazioni e note sono dichiarate a Ramacca PLOT C dal 2026-07-20 al 2026-07-24? Non attribuire cause; se manca il motivo non inventarlo.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "Ramacca",
+      "plot": "PLOT C",
+      "start": "2026-07-20",
+      "end": "2026-07-24",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "daily_status",
+    "setup": null
+  },
+  {
+    "id": "Q099",
+    "category": "causes",
+    "question": "Quali motivazioni e note sono dichiarate a SORBOLO 2 BESS PV PLANT dal 2026-10-12 al 2026-10-12? Non attribuire cause; se manca il motivo non inventarlo.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-12",
+      "end": "2026-10-12",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "daily_status",
+    "setup": null
+  },
+  {
+    "id": "Q100",
+    "category": "causes",
+    "question": "Quali motivazioni e note sono dichiarate a SORBOLO 2 BESS PV PLANT dal 2026-10-19 al 2026-10-23? Non attribuire cause; se manca il motivo non inventarlo.",
+    "expected_status": "ok",
+    "expected_scope": {
+      "plant": "SORBOLO 2 BESS",
+      "plot": "PV PLANT",
+      "start": "2026-10-19",
+      "end": "2026-10-23",
+      "node_id": null,
+      "plan": "AUTO"
+    },
+    "expected_tool": "daily_status",
+    "setup": null
+  }
+]

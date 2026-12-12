@@ -1,0 +1,26 @@
+...............................sssss...                                  [100%]
+34 passed, 5 skipped in 1.79s
+README.md: OK
+dizionario-dati.md: OK
+dominio.md: OK
+esempi.sql: OK
+manifest.json: OK
+opsify_solar.dump: OK
+osservabili.md: OK
+schema.sql: OK
+{
+  "cases": 100,
+  "categories": {
+    "stoppages": 20,
+    "delay": 20,
+    "productivity": 15,
+    "comparison": 10,
+    "progress": 5,
+    "memory": 15,
+    "ambiguity": 10,
+    "causes": 5
+  },
+  "modes": [
+    "agent"
+  ]
+}

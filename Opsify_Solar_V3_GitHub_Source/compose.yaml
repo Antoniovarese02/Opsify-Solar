@@ -1,0 +1,80 @@
+name: opsify-past-agent
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: opsify_solar
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-admin-change-me}
+      READER_PASSWORD: ${READER_PASSWORD:-local-reader-change-me}
+      POSTGRES_INITDB_ARGS: '--encoding=UTF8 --locale=en_US.utf8'
+    volumes:
+      - solar_db:/var/lib/postgresql/data
+      - ./database:/snapshot:ro
+      - ./scripts/init-db.sh:/docker-entrypoint-initdb.d/10-restore.sh:ro
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -h 127.0.0.1 -U postgres -d opsify_solar && PGPASSWORD="$$POSTGRES_PASSWORD" psql -h 127.0.0.1 -U postgres -d opsify_solar -v ON_ERROR_STOP=1 -Atc "SELECT EXISTS (SELECT 1 FROM public.plant_plots) AND EXISTS (SELECT 1 FROM pg_matviews WHERE schemaname=''bi'' AND matviewname=''mv_wbs_curves_latest'' AND ispopulated)" | grep -qx t']
+      interval: 5s
+      timeout: 5s
+      retries: 60
+  ollama:
+    image: ${OLLAMA_IMAGE:-ollama/ollama:latest}
+    volumes:
+      - models:/root/.ollama
+    environment:
+      OLLAMA_MAX_LOADED_MODELS: '1'
+      OLLAMA_NUM_PARALLEL: '1'
+    healthcheck:
+      test: ['CMD', 'ollama', 'list']
+      interval: 5s
+      timeout: 5s
+      retries: 40
+  model-init:
+    image: ${OLLAMA_IMAGE:-ollama/ollama:latest}
+    entrypoint: ['/bin/sh', '-c']
+    command: ['ollama pull "$$CHAT_MODEL" && ollama pull "$$EMBED_MODEL"']
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+      CHAT_MODEL: ${CHAT_MODEL:-qwen2.5:3b}
+      EMBED_MODEL: ${EMBED_MODEL:-qwen3-embedding:0.6b}
+    depends_on:
+      ollama:
+        condition: service_healthy
+  api:
+    build: ./backend
+    environment:
+      DB_HOST: db
+      READER_PASSWORD: ${READER_PASSWORD:-local-reader-change-me}
+      OLLAMA_URL: http://ollama:11434
+      CHAT_MODEL: ${CHAT_MODEL:-qwen2.5:3b}
+      EMBED_MODEL: ${EMBED_MODEL:-qwen3-embedding:0.6b}
+      MEMORY_PATH: /state/memory.sqlite3
+      MAX_STEPS: ${MAX_STEPS:-8}
+    volumes:
+      - agent_state:/state
+      - ./evaluation:/app/evaluation:ro
+      - ./evaluation/results:/results
+      - ./tests:/app/tests:ro
+    depends_on:
+      db:
+        condition: service_healthy
+      model-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ['CMD', 'python', '-c', 'import urllib.request; urllib.request.urlopen("http://localhost:8000/health",timeout=4)']
+      interval: 10s
+      timeout: 5s
+      retries: 30
+  ui:
+    build: ./frontend
+    environment:
+      API_URL: http://api:8000
+    ports:
+      - '127.0.0.1:8501:8501'
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  solar_db:
+  models:
+  agent_state:
