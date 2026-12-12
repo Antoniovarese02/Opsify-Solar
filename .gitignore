@@ -1,0 +1,44 @@
+# Configurazioni e credenziali locali
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Materiali del corso: condividere separatamente solo se autorizzati
+/database/
+/baseline/
+/docs/traccia_professore.pptx
+/evaluation/gold_snapshot.json
+/evaluation/offline_audit.json
+*.ipynb
+*.pptx
+*.pdf
+*.zip
+*.dump
+*.backup
+*.bak
+
+# Memoria, cache, database e risultati locali
+*.sqlite
+*.sqlite-*
+*.sqlite3*
+*.db
+*.db-*
+/state/
+/evaluation/results/*
+!/evaluation/results/.gitkeep
+/evaluation/results*.json
+*.log
+
+# Python, editor, sistema operativo
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
