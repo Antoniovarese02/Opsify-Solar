@@ -255,7 +255,6 @@ Opsify-Solar/
 Progetto universitario — Esame di Text Mining, Smart City 2 · Past.
 
 - Ciro Cafora
-- Alfonso Maria Grimaldi
 - Antonio Emanuele Varese
 - Flavia Pia Vietri
 
